@@ -508,7 +508,9 @@ section>.wrap,.hero>.wrap{position:relative;z-index:1}
 
 <script>
 /* ===== НАЛАШТУВАННЯ ПОСИЛАНЬ ===== */
-const INSTAGRAM_LINK = "https://ig.me/m/anasferaa";   // відкриває Direct одразу
+// На телефоні — одразу Direct у застосунку Instagram; на комп'ютері — профіль (там кнопка «Написати»)
+const IS_MOBILE = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+const INSTAGRAM_LINK = IS_MOBILE ? "https://ig.me/m/anasferaa" : "https://www.instagram.com/anasferaa/";
 const TELEGRAM_LINK  = "https://t.me/anasferaa";                            // напр. "https://t.me/username" — якщо порожньо, кнопки Telegram ховаються
 const CLUB_LINK      = "https://mariiaraievska-net.github.io/anasfera-club/";                           // посилання на сайт клубу «Метод Anasfera»
 /* ================================= */
